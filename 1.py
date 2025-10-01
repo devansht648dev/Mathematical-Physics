@@ -9,7 +9,7 @@ def f(x):
 def df_true(x):
     return np.cos(x)
 
-# Point of interest 
+# Point of intersection
 x0 = np.pi / 4 # 45 degrees
 
 # Range of step sizes
@@ -56,4 +56,5 @@ plt.ylabel('absolute error')
 plt.legend()
 plt.grid(True, which='both', linestyle=':')
 plt.tight_layout()
+
 plt.show()
